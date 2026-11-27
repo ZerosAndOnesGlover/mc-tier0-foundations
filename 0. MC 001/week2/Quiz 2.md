@@ -31,17 +31,57 @@ Closed book, no hints, no Claude. 15 minutes.
 
 ## Answers
 
-**Q1.** 
+**Q1.**
 
-**Q2.** 
+*Working:* ?
 
-**Q3.** 
+*Answer:* ?
 
-**Q4.** 
+**Q2.**
 
-**Q5.** 
+*Working:* ?
 
-**Q6.** 
+*Answer:* ?
+
+**Q3.**
+
+**(a)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(b)**
+
+*Answer:* ?
+
+*Why:* ?
+
+**Q4.**
+
+**(a)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(b)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**Q5.**
+
+*Working:* ?
+
+*Answer:* ?
+
+**Q6.**
+
+*Explanation:* ?
+
+*Picture (optional):* ?
 
 ---
 

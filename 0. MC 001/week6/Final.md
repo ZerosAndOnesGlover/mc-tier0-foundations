@@ -31,35 +31,185 @@ Closed book, no hints, no Claude. 2 hours, one page of your own notes.
 
 ## Answers
 
-**Q1.** 
+**Q1.**
 
-**Q2.** 
+**(a)**
 
-**Q3.** 
+*Working:* ?
 
-**Q4.** 
+*Answer:* ?
 
-**Q5.** 
+**(b)**
 
-**Q6.** 
+*Working:* ?
 
-**Q7.** 
+*Answer:* ?
 
-**Q8.** 
+**(c)**
 
-**Q9.** 
+*Working:* ?
 
-**Q10.** 
+*Answer:* ?
 
-**Q11.** 
+**Q2.**
 
-**Q12.** 
+**(a)**
 
-**Q13.** 
+*Working:* ?
 
-**Q14.** 
+*Answer:* ?
 
-**Q15.** 
+**(b)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**Q3.**
+
+**(a)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(b)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**Q4.**
+
+**(a)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(b)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(c)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**Q5.**
+
+**(a)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(b)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**Q6.**
+
+**(a)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(b)**
+
+*What I did:* ?
+
+*Answer:* ?
+
+**Q7.**
+
+**(a)**
+
+*Factorisation:* ?
+
+*Number of divisors:* ?
+
+**(b)**
+
+*Search:* ?
+
+*Answer:* ?
+
+**Q8.**
+
+**(a)**
+
+*Steps:* ?
+
+*Answer:* ?
+
+**(b)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(c)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(d)**
+
+`-23 / 5` = ? · `-23 % 5` = ? · `Math.floorMod(-23, 5)` = ?
+
+**Q9.**
+
+*Explanation:* ?
+
+*Example or picture:* ?
+
+**Q10.**
+
+*Argument, step by step:* ?
+
+*Example or picture:* ?
+
+**Q11.**
+
+*Why $\frac{1}{3}$ goes on forever:* ?
+
+*Why $\frac{3}{8}$ stops:* ?
+
+*Can a `double` store $\frac{3}{8}$ exactly? Why:* ?
+
+**Q12.**
+
+*Why $5^0 = 1$:* ?
+
+*Why $5^{-2} = \frac{1}{25}$:* ?
+
+**Q13.**
+
+*Mistake 1, and why it's tempting:* ?
+
+*Mistake 2, and why it's tempting:* ?
+
+*Correct working and answer:* ?
+
+**Q14.**
+
+*Picture:* ?
+
+*Explanation of the shortcut:* ?
+
+**Q15.**
+
+*Explanation:* ?
+
+*Smaller example (byte or 4 bits):* ?
 
 ---
 

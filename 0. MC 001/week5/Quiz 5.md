@@ -31,17 +31,63 @@ Closed book, no hints, no Claude. 15 minutes.
 
 ## Answers
 
-**Q1.** 
+**Q1.**
 
-**Q2.** 
+*Working:* ?
 
-**Q3.** 
+*Answer:* ?
 
-**Q4.** 
+**Q2.**
 
-**Q5.** 
+*Working:* ?
 
-**Q6.** 
+*Answer:* ?
+
+**Q3.**
+
+**(a)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(b)**
+
+*Steps:* ?
+
+*Answer:* ?
+
+**Q4.**
+
+**(a)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**(b)**
+
+*Reasons:* ?
+
+*Answer:* ?
+
+**Q5.**
+
+**(a)**
+
+*Remainder $r$:* ?
+
+*Java's `-20 % 6`:* ?
+
+**(b)**
+
+*Working:* ?
+
+*Answer:* ?
+
+**Q6.**
+
+*Explanation:* ?
 
 ---
 
