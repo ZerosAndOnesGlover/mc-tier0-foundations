@@ -3,8 +3,8 @@ assessment: Practice 1
 course: MC 001
 component: Practice Sets
 possible: 100
-score:
-status: submitted
+score: 50
+status: graded
 submitted: 2026-11-27
 source: "PRACTICE 1 Place Value Bases and Negative Numbers.md"
 ---
@@ -321,8 +321,20 @@ So $(-1) \times (-1) = 1$
 
 | | |
 |---|---|
-| **Score** | ___ / 100 |
-| **Percent** | ___ |
-| **Graded** | ___ |
+| **Score** | 50 / 100 |
+| **Percent** | 50% |
+| **Graded** | 2026-12-02 |
 
 **Feedback** *(for each point lost: what went wrong, why it was tempting, one follow-up question)*:
+
+Walkthrough used on Problems 1–9, so under GRADING STANDARDS §1 this attempt is scored out of half. The rewritten work is correct throughout, earning the full 50/50 of the graded half. The other 50 points await unaided variants, one per problem:
+
+1. Write $84{,}305$ in expanded form, write "seven hundred two thousand nine" as a numeral, and say what the zeros do.
+2. Convert $10110_2$, $100101_2$ and $1111111_2$ to decimal, checking each answer.
+3. Convert $43$ and $90$ to binary by both making change and repeated division, then convert both back.
+4. Convert $\text{0x2D}$ and $\text{0x101}$ to decimal, $173$ to hex, and $11011010_2$ to hex.
+5. Explain why a binary numeral ending in 0 is even, and what appending two zeros does to its value.
+6. Compute $-7 + 4$, $2 - 9$, $-5 - (-8)$, $(-4) \times (-9)$, $(-2) \times (-2) \times (-2) \times (-2)$, and $(-45) \div 5$.
+7. Find and correct the mistakes in $-2 - (-6) = -8$, $(-5) + (-3) = 8$, and $-7 > -1$, naming the temptation in each.
+8. Prove $(-1) \times (-1) = 1$ from the distributive law, naming each step.
+9. For the colour `#2F7F3F`, convert each byte to decimal, count the 24-bit colours, find the fewest bits for 500 levels, and find the rise from $-9$ °C to $4$ °C.

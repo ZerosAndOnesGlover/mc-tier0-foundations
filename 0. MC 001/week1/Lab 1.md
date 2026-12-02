@@ -3,8 +3,8 @@ assessment: Lab 1
 course: MC 001
 component: Labs
 possible: 10
-score:
-status: submitted
+score: 10
+status: graded
 submitted: 2026-11-18
 source: "LAB 1 Counting in Any Base.md"
 ---
@@ -124,8 +124,10 @@ Adding a new wheel on the left gives every old reading two versions: one with th
 
 | | |
 |---|---|
-| **Score** | ___ / 10 |
-| **Percent** | ___ |
-| **Graded** | ___ |
+| **Score** | 10 / 10 |
+| **Percent** | 100% |
+| **Graded** | 2026-12-02 |
 
 **Feedback** *(for each point lost: what went wrong, why it was tempting, one follow-up question)*:
+
+All five checkpoints are met: each prediction was written before running, the Java 25 programs run and match the expected output, and every checkpoint question is answered. No points lost.

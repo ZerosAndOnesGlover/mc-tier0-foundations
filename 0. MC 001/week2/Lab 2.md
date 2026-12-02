@@ -3,8 +3,8 @@ assessment: Lab 2
 course: MC 001
 component: Labs
 possible: 10
-score:
-status: submitted
+score: 10
+status: graded
 submitted: 2026-11-27
 source: "LAB 2 Fractions as Division.md"
 ---
@@ -207,9 +207,11 @@ percentage change:           25%
 
 | | |
 |---|---|
-| **Score** | ___ / 10 |
-| **Percent** | ___ |
-| **Graded** | ___ |
+| **Score** | 10 / 10 |
+| **Percent** | 100% |
+| **Graded** | 2026-12-02 |
 
 **Feedback** *(for each point lost: what went wrong, why it was tempting, one follow-up question)*:
+
+All five checkpoints are met: predictions were written first, Fractions.java and Percent.java run on JDK 25 with the expected output, and every question is answered. No points lost.
 

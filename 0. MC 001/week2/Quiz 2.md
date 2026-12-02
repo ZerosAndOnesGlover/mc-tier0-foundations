@@ -3,8 +3,8 @@ assessment: Quiz 2
 course: MC 001
 component: Quizzes
 possible: 10
-score:
-status: submitted
+score: 10
+status: graded
 submitted: 2026-12-02
 source: "QUIZ 2 Fractions Ratios and Percentages.md"
 ---
@@ -90,8 +90,10 @@ Closed book, no hints, no Claude. 15 minutes.
 
 | | |
 |---|---|
-| **Score** | ___ / 10 |
-| **Percent** | ___ |
-| **Graded** | ___ |
+| **Score** | 10 / 10 |
+| **Percent** | 100% |
+| **Graded** | 2026-12-02 |
 
 **Feedback** *(for each point lost: what went wrong, why it was tempting, one follow-up question)*:
+
+All answers match the key, so 10/10 on content. Integrity note: this sheet was completed with Claude, so it was not an unaided attempt under GRADING STANDARDS §3; retake it closed-book for the score to count.

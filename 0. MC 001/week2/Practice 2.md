@@ -3,8 +3,8 @@ assessment: Practice 2
 course: MC 001
 component: Practice Sets
 possible: 100
-score:
-status: submitted
+score: 100
+status: graded
 submitted: 2026-12-02
 source: "PRACTICE 2 Fractions Ratios and Percentages.md"
 ---
@@ -261,8 +261,10 @@ gives `62.5`
 
 | | |
 |---|---|
-| **Score** | ___ / 100 |
-| **Percent** | ___ |
-| **Graded** | ___ |
+| **Score** | 100 / 100 |
+| **Percent** | 100% |
+| **Graded** | 2026-12-02 |
 
 **Feedback** *(for each point lost: what went wrong, why it was tempting, one follow-up question)*:
+
+No points lost: all nine problems are correct, with reasons and second-way checks. The help line records no hints or walkthrough.
