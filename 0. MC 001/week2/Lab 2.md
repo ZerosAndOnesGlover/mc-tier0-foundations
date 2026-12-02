@@ -213,5 +213,3 @@ percentage change:           25%
 
 **Feedback** *(for each point lost: what went wrong, why it was tempting, one follow-up question)*:
 
-All five checkpoints are met: predictions were written first, Fractions.java and Percent.java run on JDK 25 with the expected output, and every question is answered. No points lost.
-

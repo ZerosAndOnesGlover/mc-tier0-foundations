@@ -129,5 +129,3 @@ Adding a new wheel on the left gives every old reading two versions: one with th
 | **Graded** | 2026-12-02 |
 
 **Feedback** *(for each point lost: what went wrong, why it was tempting, one follow-up question)*:
-
-All five checkpoints are met: each prediction was written before running, the Java 25 programs run and match the expected output, and every checkpoint question is answered. No points lost.

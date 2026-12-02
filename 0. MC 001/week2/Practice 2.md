@@ -266,5 +266,3 @@ gives `62.5`
 | **Graded** | 2026-12-02 |
 
 **Feedback** *(for each point lost: what went wrong, why it was tempting, one follow-up question)*:
-
-No points lost: all nine problems are correct, with reasons and second-way checks. The help line records no hints or walkthrough.
