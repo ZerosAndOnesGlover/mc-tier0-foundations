@@ -15,8 +15,7 @@ source: "PRACTICE 3 Exponents Powers of Two and Orders of Magnitude.md"
 **Graded against:** `PRACTICE 3 Exponents Powers of Two and Orders of Magnitude.md`
 **Points available:** 100
 
-> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it.
-> Leave the grading section alone: the grader fills it in.
+> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it. Leave the grading section alone: the grader fills it in.
 
 ---
 

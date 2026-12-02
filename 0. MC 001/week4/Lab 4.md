@@ -15,8 +15,7 @@ source: "LAB 4 Evaluation Order and Estimation.md"
 **Graded against:** `LAB 4 Evaluation Order and Estimation.md`
 **Points available:** 10
 
-> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it.
-> Leave the grading section alone: the grader fills it in.
+> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it. Leave the grading section alone: the grader fills it in.
 
 ---
 

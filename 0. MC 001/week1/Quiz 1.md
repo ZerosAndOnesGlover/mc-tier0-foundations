@@ -5,7 +5,7 @@ component: Quizzes
 possible: 10
 score:
 status: submitted
-submitted:
+submitted: 2026-11-27
 source: "QUIZ 1 Place Value Bases and Negative Numbers.md"
 ---
 
@@ -15,8 +15,7 @@ source: "QUIZ 1 Place Value Bases and Negative Numbers.md"
 **Graded against:** `QUIZ 1 Place Value Bases and Negative Numbers.md`
 **Points available:** 10
 
-> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it.
-> Leave the grading section alone: the grader fills it in.
+> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it. Leave the grading section alone: the grader fills it in.
 
 ---
 
@@ -35,8 +34,7 @@ Closed book, no hints, no Claude. 15 minutes.
 
 **Q1.**
 
-*Working:* place values from the right are $8, 4, 2, 1$; $1101_2$ has 1s in the $8$, $4$ and $1$ places,
-so $8 + 4 + 1 = 13$.
+*Working:* place values from the right are $8, 4, 2, 1$; $1101_2$ has 1s in the $8$, $4$ and $1$ places, so $8 + 4 + 1 = 13$.
 
 *Answer:* $13$
 
@@ -61,8 +59,7 @@ Bottom up, that gives $101101_2$ (check: $32 + 8 + 4 + 1 = 45$ ✓).
 
 **(a)**
 
-*Working:* hex places from the right are $16$ and $1$, and $\mathrm{A} = 10$. So
-$10 \times 16 + 7 = 160 + 7 = 167$.
+*Working:* hex places from the right are $16$ and $1$, and $\mathrm{A} = 10$. So $10 \times 16 + 7 = 160 + 7 = 167$.
 
 *Answer:* $167$
 
@@ -81,15 +78,13 @@ $10 \times 16 + 7 = 160 + 7 = 167$.
 
 **(a)**
 
-*Working:* subtracting a negative is adding the opposite: $-6 - (-10) = -6 + 10$. On the number line,
-the move from $-10$ to $-6$ is 4 steps right.
+*Working:* subtracting a negative is adding the opposite: $-6 - (-10) = -6 + 10$. On the number line, the move from $-10$ to $-6$ is 4 steps right.
 
 *Answer:* $4$
 
 **(b)**
 
-*Working:* the sizes multiply to $5 \times 3 \times 2 = 30$; two negative factors mean two flips, which
-cancel, so the result is positive.
+*Working:* the sizes multiply to $5 \times 3 \times 2 = 30$; two negative factors mean two flips, which cancel, so the result is positive.
 
 *Answer:* $30$
 
@@ -103,8 +98,7 @@ cancel, so the result is positive.
 
 **Q6.**
 
-*Explanation:* "Less than" means *to the left of* on the number line. Starting from 0, $-7$ is 7 steps
-left while $-3$ is only 3 steps left, so $-7$ lies further left and is the smaller number: $-7 < -3$.
+*Explanation:* "Less than" means *to the left of* on the number line. Starting from 0, $-7$ is 7 steps left while $-3$ is only 3 steps left, so $-7$ lies further left and is the smaller number: $-7 < -3$.
 
 ---
 

@@ -15,8 +15,7 @@ source: "PRACTICE 5 Primes GCD LCM and Remainders.md"
 **Graded against:** `PRACTICE 5 Primes GCD LCM and Remainders.md`
 **Points available:** 100
 
-> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it.
-> Leave the grading section alone: the grader fills it in.
+> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it. Leave the grading section alone: the grader fills it in.
 
 ---
 

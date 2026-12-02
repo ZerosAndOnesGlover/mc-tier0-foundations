@@ -15,8 +15,7 @@ source: "LAB 1 Counting in Any Base.md"
 **Graded against:** `LAB 1 Counting in Any Base.md`
 **Points available:** 10
 
-> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it.
-> Leave the grading section alone: the grader fills it in.
+> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it. Leave the grading section alone: the grader fills it in.
 
 ---
 
@@ -37,14 +36,11 @@ source: "LAB 1 Counting in Any Base.md"
 
 **What happened:**
 
-Rows 5–9 were `0101`, `0110`, `0111`, `1000`, `1001`. Row 16 was `0000`, and row 17 was
-`0001`.
+Rows 5–9 were `0101`, `0110`, `0111`, `1000`, `1001`. Row 16 was `0000`, and row 17 was `0001`.
 
 **Answer to the question:**
 
-Four binary wheels have only $2^4 = 16$ readings, from `0000` to `1111` (0 to 15). On the sixteenth step every
-wheel rolls over, and there is no fifth wheel to catch the final nudge, so the carry is lost and the odometer shows
-`0000` again. To show sixteen properly, set `WHEELS = 5`; it would then read `10000`. This is overflow.
+Four binary wheels have only $2^4 = 16$ readings, from `0000` to `1111` (0 to 15). On the sixteenth step every wheel rolls over, and there is no fifth wheel to catch the final nudge, so the carry is lost and the odometer shows `0000` again. To show sixteen properly, set `WHEELS = 5`; it would then read `10000`. This is overflow.
 
 ### Checkpoint 2
 
@@ -108,9 +104,7 @@ Both lines matched exactly. The other two lines were:
 
 **My prediction** *(written before running)*:
 
-8 bits: 256 values, biggest value 255.  
-16 bits: 65,536 values, biggest value 65,535.  
-1,000,000 values need 20 bits.
+8 bits: 256 values, biggest value 255. 16 bits: 65,536 values, biggest value 65,535. 1,000,000 values need 20 bits.
 
 **What happened:**
 

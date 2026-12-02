@@ -4,8 +4,8 @@ course: MC 001
 component: Labs
 possible: 10
 score:
-status: not-started
-submitted:
+status: submitted
+submitted: 2026-11-27
 source: "LAB 2 Fractions as Division.md"
 ---
 
@@ -15,8 +15,7 @@ source: "LAB 2 Fractions as Division.md"
 **Graded against:** `LAB 2 Fractions as Division.md`
 **Points available:** 10
 
-> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it.
-> Leave the grading section alone: the grader fills it in.
+> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it. Leave the grading section alone: the grader fills it in.
 
 ---
 

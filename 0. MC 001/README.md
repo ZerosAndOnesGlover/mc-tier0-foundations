@@ -5,16 +5,11 @@
 **Course material:** `0. Tier 0 - Foundations/0. MC 001 - Numbers and Number Sense/`
 **Shell variable:** `$MC001` (defined once from *Shell variables* in the vault's `9. Track Registry/4. Submissions/README.md`)
 
-Most of the trouble people have with algebra and calculus starts here, hidden. When it isn't clear *why* −3 × −4 =
-12, what ¾ "is", or why 2⁰ = 1, every rule built on top has to be memorised, and memorised rules fall apart
-under pressure. This course rebuilds **number sense**, the ability to *see* what a number is doing, from the very
-beginning. It's a computer scientist's version: bases 2 and 16 are there from the first lecture, and the course
-ends with how a computer actually stores numbers.
+Most of the trouble people have with algebra and calculus starts here, hidden. When it isn't clear *why* −3 × −4 = 12, what ¾ "is", or why 2⁰ = 1, every rule built on top has to be memorised, and memorised rules fall apart under pressure. This course rebuilds **number sense**, the ability to *see* what a number is doing, from the very beginning. It's a computer scientist's version: bases 2 and 16 are there from the first lecture, and the course ends with how a computer actually stores numbers.
 
 **Needs:** nothing. **Unlocks → CSE:** MATH 141 Week 0 (algebra and exponent review), ECE 110 (number systems), PROG 101 (integer types), CS 101 (data representation).
 
-This folder holds everything submitted for MC 001: one answer sheet per graded item, and the Java code written for
-each lab, side by side in the week it belongs to.
+This folder holds everything submitted for MC 001: one answer sheet per graded item, and the Java code written for each lab, side by side in the week it belongs to.
 
 ---
 
@@ -29,8 +24,7 @@ each lab, side by side in the week it belongs to.
 | 5 | Mon 14 – Sun 20 Dec 2026 | Primes are the atoms of multiplication, and remainders are clock arithmetic. | Lab 5 · Practice 5 · Quiz 5 |
 | 6 | Mon 28 Dec 2026 – Sun 3 Jan 2027 | A computer stores numbers on a fixed odometer, and every surprise comes from that. | Final |
 
-A week's sheets appear when its material is written (`tools/make_sheets.py`), so a week marked *awaiting material*
-is empty for now. Dates after August 2027 are provisional (CALENDAR).
+A week's sheets appear when its material is written (`tools/make_sheets.py`), so a week marked *awaiting material* is empty for now. Dates after August 2027 are provisional (CALENDAR).
 
 ---
 
@@ -39,8 +33,7 @@ is empty for now. Dates after August 2027 are provisional (CALENDAR).
 **Weights:** Practice 40% (lowest dropped) · Labs 20% · Quizzes 15% (lowest dropped) · Final 25%.
 **Sheets so far:** 16 (Practice 5 · Lab 5 · Quiz 5 · Final 1).
 
-Each sheet's `assessment:` and `possible:` join it to its row in `2. Gradebook/0 Tier0 Foundations/MC 001.md`. Don't
-rename the files or edit those two fields.
+Each sheet's `assessment:` and `possible:` join it to its row in `2. Gradebook/0 Tier0 Foundations/MC 001.md`. Don't rename the files or edit those two fields.
 
 ---
 
@@ -51,10 +44,8 @@ cd "$MC001/week1"                 # already made, with its sheets; the lab's Set
 java Lab.java                     # Java 25 compact source files, run in place
 ```
 
-Every `weekN/` folder is created together with its answer sheets when that week is built, so there is nothing to
-`mkdir`. Write the lab's `.java` files **in the week folder itself**, beside `Lab N.md`, and name them on the sheet's
-**Code:** line. Anything you only try out goes in `weekN/practice/`, which git ignores. Compiled `*.class` files are
-ignored too.
+Every `weekN/` folder is created together with its answer sheets when that week is built, so there is nothing to `mkdir`. Write the lab's `.java` files **in the week folder itself**, beside `Lab N.md`, and name them on the sheet's
+**Code:** line. Anything you only try out goes in `weekN/practice/`, which git ignores. Compiled `*.class` files are ignored too.
 
 ---
 

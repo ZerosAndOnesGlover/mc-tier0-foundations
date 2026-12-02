@@ -5,7 +5,7 @@ component: Practice Sets
 possible: 100
 score:
 status: submitted
-submitted:
+submitted: 2026-11-27
 source: "PRACTICE 1 Place Value Bases and Negative Numbers.md"
 ---
 
@@ -15,8 +15,7 @@ source: "PRACTICE 1 Place Value Bases and Negative Numbers.md"
 **Graded against:** `PRACTICE 1 Place Value Bases and Negative Numbers.md`
 **Points available:** 100
 
-> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it.
-> Leave the grading section alone: the grader fills it in.
+> Do the work, fill in this sheet, then set `status: submitted` above and ask Claude to grade it. Leave the grading section alone: the grader fills it in.
 
 ---
 
@@ -49,15 +48,12 @@ source: "PRACTICE 1 Place Value Bases and Negative Numbers.md"
 
 There are no thousands and no tens, so those places get a 0. That gives $70209$, not $729$.
 
-**(c)** In both numbers the zeros are in the thousands and tens places. They are **placeholders**: a zero
-says "nothing in this place" while still taking up the place, so every other digit stays where it belongs.
-Without them, $70209$ would be written $729$, and the 7 would mean 7 hundreds instead of 7 ten-thousands.
+**(c)** In both numbers the zeros are in the thousands and tens places. They are **placeholders**: a zero says "nothing in this place" while still taking up the place, so every other digit stays where it belongs. Without them, $70209$ would be written $729$, and the 7 would mean 7 hundreds instead of 7 ten-thousands.
 
 **Check:**
 
 - (a) Add the expanded form back up: $50000 + 0 + 300 + 0 + 6 = 50306$ ✓ matches the original.
-- (b) Expand my answer: $70209 = 7 \times 10^4 + 0 \times 10^3 + 2 \times 10^2 + 0 \times 10^1 + 9 \times 10^0$,
-  which is the expression in the question ✓
+- (b) Expand my answer: $70209 = 7 \times 10^4 + 0 \times 10^3 + 2 \times 10^2 + 0 \times 10^1 + 9 \times 10^0$, which is the expression in the question ✓
 
 ### Problem 2 · Binary to decimal (12 points)
 
@@ -85,18 +81,14 @@ $110010_2 = 32 + 16 + 2 = 50$
 
 $11111111_2 = 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255$
 
-*Second way:* use the formula $2^n - 1$, where $n$ is the number of binary digits:
-$2^8 - 1 = 256 - 1 = 255$.
+*Second way:* use the formula $2^n - 1$, where $n$ is the number of binary digits: $2^8 - 1 = 256 - 1 = 255$.
 
-*Why it works:* adding 1 to `11111111` rolls every binary wheel over to `100000000`, which is $2^8 = 256$,
-so the all-ones number must be one less. This is the binary version of $999 + 1 = 1000$: "all top digits" is always one below the next power of the base.
+*Why it works:* adding 1 to `11111111` rolls every binary wheel over to `100000000`, which is $2^8 = 256$, so the all-ones number must be one less. This is the binary version of $999 + 1 = 1000$: "all top digits" is always one below the next power of the base.
 
 **Check:**
 
-- (a) Convert 11 back by repeated division: $11 \div 2 = 5$ r 1, $5 \div 2 = 2$ r 1,
-  $2 \div 2 = 1$ r 0, $1 \div 2 = 0$ r 1. Bottom up: $1011_2$ ✓
-- (b) Convert 50 back by making change: $50 - 32 = 18$, $18 - 16 = 2$, $2 - 2 = 0$.
-  The coins 32, 16 and 2 give $110010_2$ ✓
+- (a) Convert 11 back by repeated division: $11 \div 2 = 5$ r 1, $5 \div 2 = 2$ r 1, $2 \div 2 = 1$ r 0, $1 \div 2 = 0$ r 1. Bottom up: $1011_2$ ✓
+- (b) Convert 50 back by making change: $50 - 32 = 18$, $18 - 16 = 2$, $2 - 2 = 0$. The coins 32, 16 and 2 give $110010_2$ ✓
 - (c) Both ways agree: $128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 2^8 - 1 = 255$ ✓
 
 ### Problem 3 · Decimal to binary (12 points)
@@ -198,8 +190,7 @@ $10110110_2 = \text{0xB6}$
 - (a) Convert 60 back to hex by dividing by 16: $60 = 3 \times 16 + 12$, i.e. 3C ✓
 - (b) "10" in base 16 is sixteen, so "100" is sixteen sixteens: $16 \times 16 = 256$ ✓
 - (c) Convert $\text{0xCA}$ back to decimal: $12 \times 16 + 10 = 192 + 10 = 202$ ✓
-- (d) Convert both to decimal and compare: $10110110_2 = 128 + 32 + 16 + 4 + 2 = 182$ and
-  $\text{0xB6} = 11 \times 16 + 6 = 182$ ✓
+- (d) Convert both to decimal and compare: $10110110_2 = 128 + 32 + 16 + 4 + 2 = 182$ and $\text{0xB6} = 11 \times 16 + 6 = 182$ ✓
 
 ### Problem 5 · Explain it (10 points)
 
@@ -207,20 +198,15 @@ $10110110_2 = \text{0xB6}$
 
 *Which of them are odd:* only the ones place, worth 1.
 
-*Explanation:* a binary numeral is a sum of its place values. Every place except the ones place is 2 times
-something (2, 4, 8, …), so each of those values is even and any sum of them is even. The total can therefore
-only be odd if the ones digit contributes 1: ending in 1 adds 1 to an even sum and makes it odd, while ending
-in 0 leaves the even sum unchanged.
+*Explanation:* a binary numeral is a sum of its place values. Every place except the ones place is 2 times something (2, 4, 8, …), so each of those values is even and any sum of them is even. The total can therefore only be odd if the ones digit contributes 1: ending in 1 adds 1 to an even sum and makes it odd, while ending in 0 leaves the even sum unchanged.
 
 **(b)** *Example:* $101_2 = 5$ and $1010_2 = 10$
 
 *What happens to the value:* it doubles.
 
-*Why:* writing a 0 on the end pushes every old digit one place to the left. Each place is worth twice the place
-on its right, so every digit's contribution doubles and the total doubles; the new 0 adds nothing.
+*Why:* writing a 0 on the end pushes every old digit one place to the left. Each place is worth twice the place on its right, so every digit's contribution doubles and the total doubles; the new 0 adds nothing.
 
-*Decimal version of the same fact:* writing a 0 on the end of a decimal numeral multiplies it by 10
-(45 → 450). In general, appending a 0 multiplies by the base.
+*Decimal version of the same fact:* writing a 0 on the end of a decimal numeral multiplies it by 10 (45 → 450). In general, appending a 0 multiplies by the base.
 
 **Check:**
 
@@ -251,26 +237,20 @@ on its right, so every digit's contribution doubles and the total doubles; the n
 
 **(a)** $-3 - (-5) = -8$
 
-- *What's wrong:* subtracting $-5$ asks for the move from $-5$ to $-3$, which is 2 steps right, not a step
-  further left.
-- *Why Sam probably thought it was right:* Sam saw two minus signs and remembered "subtracting a negative
-  makes it more negative". The rule that applies is "subtracting a negative is adding the opposite":
-  $-3 - (-5) = -3 + 5$.
-- *Correct answer, with a reason:* $-3 - (-5) = -3 + 5 = 2$, since removing a leftward 5-step is the same as
-  taking a rightward 5-step.
+- *What's wrong:* subtracting $-5$ asks for the move from $-5$ to $-3$, which is 2 steps right, not a step further left.
+- *Why Sam probably thought it was right:* Sam saw two minus signs and remembered "subtracting a negative makes it more negative". The rule that applies is "subtracting a negative is adding the opposite": $-3 - (-5) = -3 + 5$.
+- *Correct answer, with a reason:* $-3 - (-5) = -3 + 5 = 2$, since removing a leftward 5-step is the same as taking a rightward 5-step.
 
 **(b)** $(-4) + (-6) = 10$
 
 - *What's wrong:* two moves to the left add up to a bigger move to the left, so the answer must be negative.
-- *Why Sam probably thought it was right:* "two negatives make a positive" is a real rule, but it is about
-  flips — multiplying, or the opposite of an opposite. Addition has no flip in it, so the rule doesn't apply.
+- *Why Sam probably thought it was right:* "two negatives make a positive" is a real rule, but it is about flips — multiplying, or the opposite of an opposite. Addition has no flip in it, so the rule doesn't apply.
 - *Correct answer, with a reason:* $(-4) + (-6) = -10$: starting at $-4$ and moving 6 left lands at $-10$.
 
 **(c)** $-9 > -2$
 
 - *What's wrong:* "greater than" means to the right of on the number line, and $-9$ is to the left of $-2$.
-- *Why Sam probably thought it was right:* Sam compared the sizes 9 and 2 and ignored the direction. On a
-  thermometer $-9$ °C is colder, hence the smaller temperature.
+- *Why Sam probably thought it was right:* Sam compared the sizes 9 and 2 and ignored the direction. On a thermometer $-9$ °C is colder, hence the smaller temperature.
 - *Correct answer, with a reason:* $-9 < -2$.
 
 **Check:**
@@ -291,8 +271,7 @@ on its right, so every digit's contribution doubles and the total doubles; the n
 
 So $(-1) \times (-1) = 1$
 
-*The flip picture:* multiplying by $-1$ flips a number to the other side of zero. So $(-1) \times (-1)$ flips
-$-1$, which lands on $+1$; two flips bring us back to the positive side.
+*The flip picture:* multiplying by $-1$ flips a number to the other side of zero. So $(-1) \times (-1)$ flips $-1$, which lands on $+1$; two flips bring us back to the positive side.
 
 **Check:**
 
@@ -312,9 +291,7 @@ $-1$, which lands on $+1$; two flips bring us back to the positive side.
 
 *Number of colours:* $2^{24} = 16{,}777{,}216$
 
-*Where the number comes from:* each of the three bytes has $2^8 = 256$ values, and any red can go with any
-green and any blue, giving $256 \times 256 \times 256 = 256^3 = 2^{24}$. Equivalently, six hex digits are 24
-binary places, each with 2 readings.
+*Where the number comes from:* each of the three bytes has $2^8 = 256$ values, and any red can go with any green and any blue, giving $256 \times 256 \times 256 = 256^3 = 2^{24}$. Equivalently, six hex digits are 24 binary places, each with 2 readings.
 
 **(c)**
 
@@ -325,15 +302,13 @@ binary places, each with 2 readings.
 
 *Fewest bits:* 9
 
-*Why one byte isn't enough:* 8 bits give only 256 different values, fewer than the 300 levels wanted; 9 bits
-give 512, which is enough.
+*Why one byte isn't enough:* 8 bits give only 256 different values, fewer than the 300 levels wanted; 9 bits give 512, which is enough.
 
 **(d)** change $=$ new $-$ old $= 7 - (-12) = 7 + 12 = 19$ °C, so the temperature rose by 19 degrees.
 
 **Check:**
 
-- (a) Convert each decimal back to hex: $58 = 3 \times 16 + 10 \to \text{0x3A}$,
-  $127 = 7 \times 16 + 15 \to \text{0x7F}$, $255 = 15 \times 16 + 15 \to \text{0xFF}$ ✓
+- (a) Convert each decimal back to hex: $58 = 3 \times 16 + 10 \to \text{0x3A}$, $127 = 7 \times 16 + 15 \to \text{0x7F}$, $255 = 15 \times 16 + 15 \to \text{0xFF}$ ✓
 - (b) Count another way: $256 \times 256 \times 256 = 16{,}777{,}216 = 2^{24}$ ✓
 - (c) 9 bits give 512, which is at least 300 ✓, and 8 bits give only 256 ✓
 - (d) Undo it: $-12 + 19 = 7$ ✓
